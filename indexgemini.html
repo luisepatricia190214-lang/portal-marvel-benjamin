@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d"><meta name="description" content="Portal Marvel do Benjamin: heróis, vilões, armaduras Mark, poderes e clipes."><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="portal-version" content="33.1">
+<title>Avengers do Benjamin · Portal Marvel</title>
+<style>
+:root{--bg:#09090d;--panel:#17171f;--line:#30303a;--red:#d51c2b;--gold:#e5b34d;--muted:#aaaab5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f2ed;font:15px Arial,sans-serif}header{display:flex;align-items:center;justify-content:space-between;padding:15px 5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#09090df2;z-index:3}.logo{background:var(--red);font-weight:900;font-size:22px;padding:7px 10px}.brand{display:flex;align-items:center;gap:12px}.sub,.muted{color:var(--muted);font-size:12px}.tag{color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:2px}nav{display:flex;gap:8px;padding:12px 5%;overflow:auto;background:#101016;position:sticky;top:61px;z-index:2}button{cursor:pointer;color:inherit;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:10px 13px}button.active,.primary{background:#a91420;border-color:#d51c2b}main{max-width:1100px;margin:auto;padding:22px 5%}.hero{min-height:360px;border-radius:16px;padding:30px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(90deg,#08090ef5 0%,#08090db8 55%,#08090d33),linear-gradient(0deg,#09090d,transparent 75%),url('https://image.tmdb.org/t/p/original/8x7Ej0LnHdKUqil6x3K5Xw0Q5pV.jpg') center/cover}.hero h1{font-size:clamp(34px,6vw,62px);line-height:.95;margin:12px 0;color:var(--gold)}.hero p{max-width:520px;line-height:1.5}.section{margin-top:30px}.section h2{margin:5px 0 14px;font-size:25px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:13px}.card,.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;background:#222}.card button{width:100%;text-align:left;border:0;border-radius:0;padding:11px}.card b{display:block;margin-bottom:5px}.box{padding:16px}.pill{display:inline-block;border:1px solid #55464a;color:#e9c9a5;border-radius:30px;padding:4px 8px;font-size:10px}.hidden{display:none!important}.game-page{min-height:65vh}.back-games{margin:0 0 18px}.memory-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.memory-card{padding:4px;min-height:92px;display:flex;align-items:center;justify-content:center;overflow:hidden}.memory-card img{width:100%;height:82px;object-fit:cover;border-radius:5px;background:linear-gradient(145deg,#142b40,#651c2b)}.memory-card img.portrait-local-fallback{object-fit:cover}.memory-card span{font-size:28px}.memory-card.matched{border-color:#d6ad55;opacity:.65}.domino-board{display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-height:90px;padding:12px;background:#090b12;border:1px dashed #6a5b3a;border-radius:10px}.domino-tile{display:flex;align-items:stretch;border:2px solid #c5a45b;background:#eee8d8;color:#171717;border-radius:8px;padding:5px;gap:4px;min-width:74px;min-height:54px}.domino-half{flex:1;display:grid;place-items:center;font-size:22px;min-width:26px}.domino-divider{width:2px;background:#777}.domino-hand{display:flex;gap:8px;flex-wrap:wrap}.domino-hand button{padding:5px;background:transparent}.domino-hand button .domino-tile{min-height:50px}.game-status{font-weight:bold;color:var(--gold)}@media(max-width:600px){.memory-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.memory-card{min-height:66px;padding:3px}.memory-card img{height:60px}.domino-tile{min-width:62px;min-height:48px}.domino-half{font-size:18px}}input{width:100%;background:var(--panel);border:1px solid var(--line);padding:13px;border-radius:9px;color:white;margin:12px 0}.detail{display:grid;grid-template-columns:minmax(160px, .8fr) 1.2fr;gap:20px}.detail img{width:100%;border-radius:12px;max-height:440px;object-fit:cover}.armor{padding:15px}.armor h3{margin:7px 0}.timeline{border-left:2px solid var(--red);padding-left:18px;margin:18px 0}.timeline article{margin:0 0 20px}.footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:25px;font-size:12px}@media(max-width:600px){.hero{min-height:300px;padding:20px}.detail{grid-template-columns:1fr}.detail img{max-height:300px}header{padding:12px 4%}nav{top:58px;padding:10px 4%}}
+
+.person-card{padding:0;text-align:left;overflow:hidden;display:flex;flex-direction:column;min-height:245px;transition:transform .18s,border-color .18s}
+.person-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.person-card img{width:100%;height:190px;object-fit:cover;background:#20202a}
+.person-card .card-info{padding:11px}
+.person-card .card-info b{display:block;margin-bottom:5px}
+.person-card .card-info small{color:var(--muted)}
+.detail-page{display:grid;grid-template-columns:minmax(150px,.75fr) 1.25fr;gap:18px;margin-top:16px}
+.detail-page>img{width:100%;max-height:470px;object-fit:cover;border-radius:12px}
+.back{margin:12px 0}
+.armor-card{padding:0;text-align:left;overflow:hidden}
+.armor-card img{width:100%;height:175px;object-fit:cover;background:#191922}
+.armor-card .card-info{padding:12px}
+@media(max-width:600px){.detail-page{grid-template-columns:1fr}.detail-page>img{max-height:320px}}
+
+/* VERSÃO 4.0 — central de comando e fichas expandidas */
+:root{--cyan:#53d7f5}
+.feature-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.feature-tile{background:linear-gradient(135deg,#1b1b27,#101018);border:1px solid #343444;border-radius:13px;padding:16px;min-height:120px}
+.feature-tile strong{display:block;color:var(--gold);font-size:16px;margin:8px 0}
+.feature-tile p{color:var(--muted);font-size:12px;line-height:1.45}
+.section-kicker{color:var(--cyan);font-size:10px;font-weight:bold;letter-spacing:2px}
+.video-card{display:flex;flex-direction:column;gap:10px;padding:15px;background:linear-gradient(145deg,#1b1b25,#101016);border:1px solid var(--line);border-radius:12px}
+.video-card .video-icon{font-size:32px}.video-card a{color:#f3c967;text-decoration:none;font-weight:bold}.video-card a:hover{text-decoration:underline}
+.stat-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.stat{background:#101722;border:1px solid #29404b;border-radius:8px;padding:8px 10px;font-size:11px;color:#c5eefa}
+.mission-banner{border:1px solid #3b3b49;border-left:4px solid var(--red);border-radius:10px;padding:13px 15px;background:#111119;margin:16px 0;line-height:1.5}
+.person-card img{background:radial-gradient(circle at 50% 35%,#454553,#171720 70%)}
+.armor-card img{background:#12131b}
+@media(max-width:600px){.feature-strip{grid-template-columns:1fr 1fr}.feature-tile{padding:12px}.video-card{min-height:150px}}
+
+/* V5.0 — identidade cinematográfica Avengers do Benjamin */
+.avengers-hero{position:relative;isolation:isolate;overflow:hidden;min-height:470px;align-items:center;text-align:center;justify-content:center;background:radial-gradient(ellipse at 50% 44%,#354052 0%,#141923 34%,#08090e 76%),linear-gradient(135deg,#160b12,#08090e 55%,#1b0d10);border:1px solid #5a4b39;box-shadow:0 18px 60px #0009,inset 0 0 55px #0009}
+.avengers-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#08090d44,#08090dbb),repeating-linear-gradient(115deg,transparent 0 55px,#ffffff08 56px 57px);}
+.avengers-hero:after{content:"";position:absolute;z-index:-1;width:280px;height:280px;border:1px solid #d6a74b55;border-radius:50%;box-shadow:0 0 0 24px #d6a74b0b,0 0 0 54px #d6a74b08,0 0 55px #e7b64b33;top:35px;left:50%;transform:translateX(-50%)}
+.avengers-lockup{position:relative;margin:12px auto 0;text-shadow:0 4px 20px #000}
+.hero-eyebrow,.hero-subline{display:block;color:#eacb8b;font-weight:800;letter-spacing:3px;font-size:10px}
+.avengers-wordmark{display:flex;align-items:center;justify-content:center;gap:3px;margin:15px 0 2px;font-weight:1000;font-stretch:condensed;font-size:clamp(40px,10vw,82px);letter-spacing:-4px;line-height:.95;color:#e9edf2;-webkit-text-stroke:1px #9da8b4;text-shadow:0 3px 0 #46515d,0 6px 0 #202832,0 12px 28px #000,0 0 24px #d7a74455}
+.a-emblem{display:inline-grid;place-items:center;width:clamp(52px,12vw,88px);height:clamp(52px,12vw,88px);border:5px solid #d7a744;border-radius:50%;color:#f0c56c;font-size:.78em;line-height:1;letter-spacing:-5px;box-shadow:0 0 18px #e9ad3c55,inset 0 0 12px #e9ad3c33;-webkit-text-stroke:0}
+.benjamin-wordmark{font-size:clamp(22px,5vw,39px);font-weight:1000;letter-spacing:5px;color:#e9b94e;text-shadow:0 3px #70451b,0 7px 20px #000}
+.hero-subline{margin-top:15px}.hero-copy{max-width:560px;margin:22px auto 16px;line-height:1.6;color:#e0e3e8}.hero-cta{font-weight:900;letter-spacing:.5px;padding:13px 20px;box-shadow:0 5px 24px #c21d2e55}.hero-signature{position:absolute;bottom:14px;left:0;right:0;color:#b8a57d;font-size:9px;letter-spacing:2px}
+.hero-orbit{position:absolute;border:1px solid #e5b34d22;border-radius:50%;pointer-events:none}.orbit-one{width:520px;height:520px}.orbit-two{width:650px;height:650px;border-style:dashed;opacity:.5}
+.voice-dock{position:fixed;z-index:10;bottom:12px;left:50%;transform:translateX(-50%);width:min(94%,520px);display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid #77613b;border-radius:14px;background:#10131bed;box-shadow:0 8px 32px #000b;backdrop-filter:blur(10px)}
+.voice-dock #jarvisMode[aria-pressed="true"]{background:linear-gradient(135deg,#17465a,#183a48);border-color:#64d8f5;color:#b9f2ff;box-shadow:0 0 14px #31c9ef55}.voice-dock.jarvis-active{border-color:#36b9dc;box-shadow:0 0 22px #18a9d455,0 8px 32px #000b}.voice-dock .voice-label{flex:1;min-width:0}.voice-dock strong{display:block;color:#f2cf83;font-size:12px}.voice-dock small{display:block;color:#c0c3ca;font-size:10px;margin-top:3px}.voice-dock button{white-space:nowrap;padding:9px 11px;font-size:11px}.voice-dock button:focus-visible,button:focus-visible{outline:3px solid #f1c66c;outline-offset:2px}body{padding-bottom:82px}
+@media(max-width:600px){.avengers-hero{min-height:420px;padding:24px 14px}.avengers-wordmark{letter-spacing:-3px}.benjamin-wordmark{letter-spacing:3px}.voice-dock{bottom:7px;gap:5px;padding:8px}.voice-dock button{padding:9px 8px;font-size:10px}.voice-dock .voice-label small{max-width:120px}}
+
+/* V6.0 — abertura limpa com a marca original Avengers */
+.intro-splash{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:42px;padding:28px 22px;background:radial-gradient(ellipse at 50% 42%,#263447 0%,#111923 38%,#05070b 78%),linear-gradient(135deg,#080b12,#160b0e);overflow:hidden}
+.intro-splash:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(118deg,transparent 0 110px,#aabbd00a 111px 113px),radial-gradient(circle at 50% 50%,transparent 0 24%,#0008 75%);pointer-events:none}
+.intro-avengers-logo{position:relative;display:block;width:min(88vw,760px);max-height:34vh;object-fit:contain;filter:drop-shadow(0 12px 24px #000b) drop-shadow(0 0 20px #b7c9df33)}
+.intro-enter{position:relative;border:1px solid #d9b66d;border-radius:3px;background:linear-gradient(180deg,#e3c37b,#a97930);color:#15100a;font-weight:900;font-size:clamp(17px,4vw,23px);letter-spacing:1px;padding:17px 30px;min-width:min(82vw,340px);box-shadow:0 8px 35px #0009,0 0 28px #e1b75a2b;text-transform:uppercase}
+.intro-enter:active{transform:scale(.98)}
+.armor-photo,.armor-detail-photo{position:relative;overflow:hidden;background:radial-gradient(circle,#303b4b,#11141b 70%);display:flex;align-items:center;justify-content:center}
+.armor-photo{height:210px}.armor-photo img{width:100%;height:100%;object-fit:contain;background:#0b0d12}.armor-photo span,.armor-detail-photo span{display:none;color:#c7cbd2;font-size:12px}.armor-photo.photo-error span,.armor-detail-photo.photo-error span{display:block}.armor-detail-photo{width:100%;min-height:300px;border-radius:12px}.armor-detail-photo img{width:100%;max-height:540px;object-fit:contain}
+.poster-crop{background-repeat:no-repeat;background-size:200% 100%;background-color:#11131a}.poster-crop.card-photo{width:100%;height:205px}.poster-crop.detail-photo{width:100%;height:470px;border-radius:12px}.poster-crop.detail-static{width:100%;height:440px;border-radius:12px;flex:0 0 auto}
+.person-card .card-photo{display:block}.person-card img.card-photo{width:100%;height:205px;object-fit:cover}.detail-page>.detail-photo{max-height:470px}.voice-dock select{max-width:145px;min-width:95px;background:#171b24;color:#f5f2ed;border:1px solid #655638;border-radius:8px;padding:8px 6px;font-size:10px}
+@media(max-width:600px){.intro-splash{gap:34px}.intro-avengers-logo{width:92vw;max-height:30vh}.intro-enter{padding:16px 18px}.armor-photo{height:185px}.poster-crop.card-photo{height:190px}.poster-crop.detail-photo{height:320px}.poster-crop.detail-static{height:300px}.voice-dock{flex-wrap:wrap}.voice-dock .voice-label{flex-basis:100%}.voice-dock select{flex:1;max-width:none}}
+
+/* V9.0 — treinamento interativo e acabamento cinematográfico */
+:root{--electric:#6fdcff}
+html{scroll-behavior:smooth}
+.avengers-hero{animation:heroReveal .9s ease both}
+.hero-orbit{animation:orbitSpin 32s linear infinite}.orbit-two{animation-direction:reverse}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes heroReveal{from{opacity:.55;filter:brightness(.65);transform:scale(.985)}to{opacity:1;filter:brightness(1);transform:scale(1)}}
+.card,.person-card,.armor-card,.feature-tile{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.person-card:hover,.armor-card:hover,.feature-tile:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 10px 28px #0007}
+.mission-console{margin:18px 0;background:radial-gradient(ellipse at 100% 0,#203747 0%,#17171f 48%);border-color:#466273}
+.mission-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.mission-score{font-size:13px;color:#d7e9f2}.mission-score b{color:var(--gold);font-size:18px}
+.mission-console h3{font-size:clamp(20px,4vw,28px);line-height:1.3;margin:24px 0}
+.mission-answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mission-answers button{text-align:left;min-height:54px;border-color:#40505b;background:#101923;font-weight:700}
+.mission-answers button:disabled{opacity:1;cursor:default}.mission-answers button.correct{border-color:#5ecb92;background:#123324}.mission-answers button.wrong{border-color:#e36d72;background:#3a171c}
+.mission-feedback{min-height:42px;line-height:1.5;color:#e5c77e}.mission-console #nextMission{margin:8px 8px 0 0}.mission-console #nextMission:disabled{opacity:.45;cursor:not-allowed}
+.voice-dock{gap:6px}.voice-dock button{transition:filter .2s,transform .2s}.voice-dock button:active{transform:scale(.96)}
+@media(max-width:600px){.mission-answers{grid-template-columns:1fr}.mission-console{padding:13px}.mission-top{align-items:flex-start}.voice-dock{flex-wrap:wrap}.voice-dock .voice-label{flex-basis:100%}.voice-dock select{max-width:42%}body{padding-bottom:118px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* V11.0 — vozes cinematográficas por personagem */
+.voice-character{margin-top:16px;padding:14px;border:1px solid #665333;border-radius:12px;background:linear-gradient(135deg,#171d27,#101016)}
+.voice-character h3{margin:0 0 7px;color:#f0cb7b}.voice-character p{margin:6px 0 12px;color:#c8cbd2;font-size:13px;line-height:1.45}.voice-actions{display:flex;flex-wrap:wrap;gap:8px}.voice-actions button{flex:1 1 150px;font-weight:700}.voice-actions .voice-en{border-color:#4a91a7;background:#112a35}.voice-actions .voice-pt{border-color:#7b5d37;background:#332516}.voice-source{font-size:11px!important;color:#9ea5b2!important;margin-top:10px!important}.voice-player{margin-top:12px;aspect-ratio:16/9;background:#05070b;border-radius:10px;overflow:hidden}.voice-player iframe{width:100%;height:100%;border:0}.voice-player a{display:flex;height:100%;align-items:center;justify-content:center;color:#f4d18a;text-decoration:none;font-weight:bold;padding:18px;text-align:center}
+@media(max-width:600px){.voice-actions{display:grid;grid-template-columns:1fr}.voice-actions button{width:100%}}
+
+/* V13 — cartas Super Trunfo e navegação funcional */
+.supertrunfo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px;margin-top:18px}
+.trunfo-card{padding:0;text-align:left;overflow:hidden;border:1px solid #80663a;background:linear-gradient(155deg,#22232b,#101117 70%);box-shadow:0 8px 24px #0006;transition:transform .16s,border-color .16s}
+.trunfo-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.trunfo-head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:linear-gradient(90deg,#7d1821,#25202a)}
+.trunfo-head small{font-size:9px;letter-spacing:1.4px;color:#f8d99c;font-weight:bold}
+.trunfo-photo{width:100%;height:155px;object-fit:cover;object-position:center 25%;background:#252530;display:block}
+.trunfo-art{height:155px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 35%,#555064,#171923 72%);isolation:isolate}
+.trunfo-art>.trunfo-photo{width:100%;height:100%;object-fit:cover;object-position:center 24%;filter:saturate(1.5) contrast(1.2) brightness(1.04);transform:scale(1.025)}
+.trunfo-art>.poster-crop.trunfo-photo{height:100%;background-size:cover;filter:saturate(1.55) contrast(1.18)}
+.trunfo-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#08090d55 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(135deg,#f3c65b20,transparent 42%,#d51c2b35);mix-blend-mode:soft-light;border-bottom:2px solid #e5b34d}
+.trunfo-art-label{position:absolute;z-index:1;left:8px;bottom:8px;padding:4px 7px;border:1px solid #f3d58b;background:#14131bd9;color:#ffe2a0;border-radius:4px;font-size:8px;font-weight:900;letter-spacing:1px;box-shadow:0 2px 8px #0008}
+.trunfo-info{padding:11px 12px}.trunfo-info h3{margin:0 0 3px;color:#f2cc78;font-size:16px}.trunfo-info .identity{color:var(--muted);font-size:11px;display:block;margin-bottom:10px}
+.trunfo-stat{display:grid;grid-template-columns:78px 1fr 25px;align-items:center;gap:7px;margin:7px 0;font-size:10px;color:#e8e5df}
+.trunfo-track{height:7px;border-radius:10px;background:#34343d;overflow:hidden}.trunfo-fill{height:100%;border-radius:10px;background:linear-gradient(90deg,#9e1724,#e9bd5e)}
+.trunfo-value{text-align:right;color:#f4d48e;font-weight:bold;font-variant-numeric:tabular-nums}
+.profile-actions{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 5px}.profile-actions button{font-weight:bold}.trunfo-note{font-size:11px;color:var(--muted);line-height:1.5}
+@media(max-width:600px){.supertrunfo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.trunfo-art{height:125px}.trunfo-photo{height:125px}.trunfo-info{padding:9px}.trunfo-stat{grid-template-columns:66px 1fr 22px;gap:5px;font-size:9px}}
+.wiki-portrait{object-position:center 22%}.generated-avatar{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 25%,#5a2430,#151923 68%,#080a0f);color:#f2c76b;border:1px solid rgba(242,199,107,.45);font-weight:900;letter-spacing:2px;text-shadow:0 2px 10px #000}.generated-avatar span{font-size:clamp(22px,5vw,42px)}.portrait-fallback{width:100%;height:100%;min-height:60px;border-radius:6px;background:radial-gradient(circle at 50% 30%,#4c2630,#121721 75%);color:#f2c76b;display:grid;place-items:center}.portrait-fallback span{font-size:clamp(18px,4vw,34px)}.trunfo-art .portrait-fallback{min-height:170px}.person-card .portrait-fallback{min-height:120px}
+
+.trunfo-game{margin:18px 0;border:1px solid #80663a;background:linear-gradient(145deg,#171c27,#101117)}
+.duel-setup{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.duel-setup label{display:grid;gap:6px;color:#f0cb7b;font-weight:700;font-size:12px;flex:1 1 220px}.duel-setup select{width:100%;padding:11px;border-radius:8px;background:#171923;color:#fff;border:1px solid #77613b}.duel-arena{margin-top:16px}.duel-contenders{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duel-contender{padding:12px;border:1px solid #665333;border-radius:12px;background:#11141c;min-width:0}.duel-contender h4{margin:7px 0;color:#f2cc78}.duel-contender .duel-art{height:115px;overflow:hidden;border-radius:8px;background:#252530}.duel-contender .duel-art img,.duel-contender .duel-art .poster-crop{width:100%;height:100%;object-fit:cover}.duel-choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.duel-choice button{padding:11px 7px;font-weight:800}.duel-result{padding:13px;border-radius:10px;background:#25202a;border:1px solid #9b7844;margin-top:12px}.achievement-panel{border-top:1px solid #54452f;margin-top:20px;padding-top:14px}.achievement-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}.achievement{padding:10px;border:1px solid #4a4d58;border-radius:9px;background:#12151d}.achievement.unlocked{border-color:#c89e4e;background:linear-gradient(135deg,#302719,#15151a)}.achievement b{display:block;color:#f2cc78;margin-bottom:3px}.achievement small{color:#aeb3bf}.achievement-progress{height:5px;background:#34343d;border-radius:8px;margin-top:8px;overflow:hidden}.achievement-progress span{display:block;height:100%;background:linear-gradient(90deg,#a21d2b,#eac56d)}.trunfo-extra{margin-top:18px;padding-top:14px;border-top:1px solid #54452f}.duel-history{display:grid;gap:7px}.duel-history-item{padding:9px;border:1px solid #444653;border-radius:8px;background:#11151d;font-size:12px}.tournament-match{padding:13px;border:1px solid #8b6b36;border-radius:10px;background:#11151d;margin-top:12px}.duel-result{animation:revealDuel .45s ease-out}@keyframes revealDuel{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@media(max-width:600px){.duel-contenders{gap:7px}.duel-contender{padding:8px}.duel-contender .duel-art{height:90px}.duel-choice{gap:6px}.duel-choice button{font-size:12px;padding:9px 4px}}
+
+.stark-home-hero{position:relative;overflow:hidden;min-height:300px;border:1px solid #3c414d;border-radius:18px;padding:clamp(22px,5vw,42px);display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:20px;background:radial-gradient(circle at 78% 48%,#164c6680 0,transparent 24%),linear-gradient(115deg,#11151e 
